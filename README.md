@@ -22,23 +22,33 @@ Tenho experiência com um conjunto diversificado de tecnologias, sempre buscando
   <a href="https://p5js.org/" target="_blank"> <img src="https://seeklogo.com/images/P/p5-js-logo-F1005670BE-seeklogo.com.png" alt="p5js" width="40" height="40"/> </a>
 </p>
 
-- **Frontend:** JavaScript, TypeScript, Vue.js, React, React Native, HTML5, CSS3
-- **Backend:** Node.js, Ruby
-- **Bancos de Dados:** Firebase
-- **Outras Ferramentas:** Electron, p5.js, Webpack, SonicPi, Git
+## 🎮 Jogos e mods
 
-## 🎮 Projetos em Destaque
+| Projeto | O que você encontra |
+| --- | --- |
+| [PokéSurvivor Friends](https://github.com/paulor8bit/pokesurvivorfriends) | Meu fork do PokéSurvivor de JPTER78, com foco em partidas solo e cooperativas por convite. |
+| [Mia: Costa Esmeralda](https://github.com/paulor8bit/mia-costa-esmeralda) | Uma aventura de plataforma em Lua e LÖVE, com uma gatinha e visual inspirado nos jogos de 16 bits. |
+| [Neon Fighters](https://github.com/paulor8bit/neon-fighters) | Projeto de jogo de luta para Android com IKEMEN GO e personagens chibi em pixel art. |
+| [Balatro Mod Installer](https://github.com/paulor8bit/BalatroMODInstaller) | Ferramenta em Python para facilitar a instalação de mods do Balatro. |
 
-Aqui estão alguns projetos que representam minha paixão por desenvolvimento e games:
+## 🛠️ Aplicativos e ferramentas
 
-| Projeto | Descrição | Tecnologias |
-|---|---|---|
-| **[Pixel-Quest](https://github.com/paulor8bit/Pixel-Quest)** | Uma aventura em pixel art que estou desenvolvendo, explorando mecânicas de RPG. | `TypeScript` |
-| **[spaceNavinha](https://github.com/paulor8bit/spaceNavinha)** | Um clássico jogo de nave (Shoot 'em up) feito com a biblioteca p5.js. | `JavaScript`, `p5.js` |
-| **[battle-rpg-pokemon](https://github.com/paulor8bit/battle-rpg-pokemon)** | Uma recriação do sistema de batalha clássico de Pokémon. | `JavaScript` |
-| **[HTML-Live-Runner](https://github.com/paulor8bit/HTML-Live-Runner)** | Projeto para visualização de documentos PDF como um flipbook interativo. | `PDF`, `JavaScript` |
-| **[flipbook-PDF](https://github.com/paulor8bit/flipbook-PDF)** | Um aplicativo de desktop que permite visualizar código HTML em tempo real. | `Electron`, `JavaScript` |
-| **[RSSNotifica](https://github.com/paulor8bit/RSSNotificaw)** | Ferramenta de notificação e agregação de conteúdo via RSS Feed. | `Electron`, `JavaScript` |
+| Projeto | O que faz |
+| --- | --- |
+| [QRDrop](https://github.com/paulor8bit/QRDrop) | Compartilha arquivos e textos entre dispositivos pelo navegador, com pareamento por QR Code. |
+| [RSS Bubble](https://github.com/paulor8bit/RSS-Bubble) | Aplicativo Android em Kotlin para acompanhar feeds RSS com notificações flutuantes. |
+| [ReadMD](https://github.com/paulor8bit/ReadMD) | Leitor de Markdown e texto para desktop, feito com Electron. |
+| [HTML Live Runner](https://github.com/paulor8bit/HTML-Live-Runner) | Aplicativo Electron para colar código HTML e visualizar o resultado em outra janela. |
+| [flipbook-PDF](https://github.com/paulor8bit/flipbook-PDF) | Ferramenta para preparar um flipbook para impressão a partir de um PDF de oito páginas. |
+
+## 💻 Tecnologias que aparecem por aqui
+
+- **Web:** JavaScript, TypeScript, React, Vue, HTML e CSS.
+- **Desktop e mobile:** Electron, React Native, Kotlin e Java.
+- **Jogos e experimentos:** Lua, LÖVE, p5.js e IKEMEN GO.
+- **Ferramentas e automação:** Python, Node.js e Git.
+
+Também mantenho estudos e experiências mais antigas, como [spaceNavinha](https://github.com/paulor8bit/spaceNavinha), [battle-rpg-pokemon](https://github.com/paulor8bit/battle-rpg-pokemon) e [Pokedex](https://github.com/paulor8bit/Pokedex).
 
 
 ## 📫 Como me encontrar
@@ -68,3 +78,7 @@ Estou sempre aberto a novas conexões e oportunidades. Você pode me encontrar e
     <img src="https://komarev.com/ghpvc/?username=paulor8bit&label=Profile%20views&color=0e75b6&style=flat" alt="paulor8bit profile views" />
   </a>
 </p>
+
+
+
+
