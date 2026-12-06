@@ -22,28 +22,6 @@ Tenho experiência com um conjunto diversificado de tecnologias, sempre buscando
   <a href="https://p5js.org/" target="_blank"> <img src="https://seeklogo.com/images/P/p5-js-logo-F1005670BE-seeklogo.com.png" alt="p5js" width="40" height="40"/> </a>
 </p>
 
-## 🎮 Jogos
-
-| Projeto | O que você encontra |
-| --- | --- |
-| [Space Navinha](https://github.com/paulor8bit/spaceNavinha) | Shoot 'em up roguelike espacial em HTML5 Canvas puro, com cartas de poder, chefes e rotas. [Jogue no navegador](https://spacenavinha.surge.sh/). |
-| [Horda RPG](https://github.com/paulor8bit/HordaRPG) | Roguelike de cartas contra hordas em pixel art 16-bit, feito em Lua e LÖVE para Android. |
-| [Jogo dos Dados](https://github.com/paulor8bit/Jogo-do-Dado) | Roguelike de construção de baralho inspirado em Balatro, mas com a mecânica central baseada em dados. |
-| [Mia: Costa Esmeralda](https://github.com/paulor8bit/mia-costa-esmeralda) | Uma aventura de plataforma em Lua e LÖVE, com uma gatinha e visual inspirado nos jogos de 16 bits. |
-| [Neon Fighters](https://github.com/paulor8bit/neon-fighters) | Projeto de jogo de luta para Android com IKEMEN GO e personagens chibi em pixel art. |
-| [Sanrio for Kindle](https://github.com/paulor8bit/Sanrio-For-Kindle) | Bichinho virtual com Hello Kitty, Cinnamoroll, Kuromi e My Melody para as pausas de leitura no Kindle. |
-| [Find the Number](https://github.com/paulor8bit/find-the-number) | Jogo de adivinhação colorido para o terminal, em Ruby, com dificuldades, dicas e Hall da Fama. |
-
-## 🧩 Mods e traduções
-
-| Projeto | O que você encontra |
-| --- | --- |
-| [PokéSurvivor Friends](https://github.com/paulor8bit/pokesurvivorfriends) | Meu fork do PokéSurvivor de JPTER78, com foco em partidas solo e cooperativas por convite. |
-| [PokeK PT-BR](https://github.com/paulor8bit/Pokepal-for-Kindle-PTBR) | Tradução para português do PokePal for Kindle, o companheiro Pokémon para as pausas de leitura. |
-| [Balatromon PT-BR](https://github.com/paulor8bit/Balatromon-PTBR) | Tradução para português do Balatromon, mod de Digimon para o Balatro. |
-| [PokeWilds PT-BR](https://github.com/paulor8bit/pokewildsPT-BR) | Fork do PokeWilds para tradução em português. |
-| [Balatro Mod Installer](https://github.com/paulor8bit/BalatroMODInstaller) | Ferramenta em Python para facilitar a instalação de mods do Balatro. |
-
 ## 📱 Aplicativos Android
 
 | Projeto | O que faz |
@@ -65,6 +43,28 @@ Tenho experiência com um conjunto diversificado de tecnologias, sempre buscando
 | [ReadMD](https://github.com/paulor8bit/ReadMD) | Leitor de Markdown e texto para desktop, feito com Electron. |
 | [HTML Live Runner](https://github.com/paulor8bit/HTML-Live-Runner) | Aplicativo Electron para colar código HTML e visualizar o resultado em outra janela. |
 | [flipbook-PDF](https://github.com/paulor8bit/flipbook-PDF) | Ferramenta para preparar um flipbook para impressão a partir de um PDF de oito páginas. |
+
+## 🎮 Jogos
+
+| Projeto | O que você encontra |
+| --- | --- |
+| [Space Navinha](https://github.com/paulor8bit/spaceNavinha) | Shoot 'em up roguelike espacial em HTML5 Canvas puro, com cartas de poder, chefes e rotas. [Jogue no navegador](https://spacenavinha.surge.sh/). |
+| [Horda RPG](https://github.com/paulor8bit/HordaRPG) | Roguelike de cartas contra hordas em pixel art 16-bit, feito em Lua e LÖVE para Android. |
+| [Jogo dos Dados](https://github.com/paulor8bit/Jogo-do-Dado) | Roguelike de construção de baralho inspirado em Balatro, mas com a mecânica central baseada em dados. |
+| [Mia: Costa Esmeralda](https://github.com/paulor8bit/mia-costa-esmeralda) | Uma aventura de plataforma em Lua e LÖVE, com uma gatinha e visual inspirado nos jogos de 16 bits. |
+| [Neon Fighters](https://github.com/paulor8bit/neon-fighters) | Projeto de jogo de luta para Android com IKEMEN GO e personagens chibi em pixel art. |
+| [Sanrio for Kindle](https://github.com/paulor8bit/Sanrio-For-Kindle) | Bichinho virtual com Hello Kitty, Cinnamoroll, Kuromi e My Melody para as pausas de leitura no Kindle. |
+| [Find the Number](https://github.com/paulor8bit/find-the-number) | Jogo de adivinhação colorido para o terminal, em Ruby, com dificuldades, dicas e Hall da Fama. |
+
+## 🧩 Mods e traduções
+
+| Projeto | O que você encontra |
+| --- | --- |
+| [PokéSurvivor Friends](https://github.com/paulor8bit/pokesurvivorfriends) | Meu fork do PokéSurvivor de JPTER78, com foco em partidas solo e cooperativas por convite. |
+| [PokeK PT-BR](https://github.com/paulor8bit/Pokepal-for-Kindle-PTBR) | Tradução para português do PokePal for Kindle, o companheiro Pokémon para as pausas de leitura. |
+| [Balatromon PT-BR](https://github.com/paulor8bit/Balatromon-PTBR) | Tradução para português do Balatromon, mod de Digimon para o Balatro. |
+| [PokeWilds PT-BR](https://github.com/paulor8bit/pokewildsPT-BR) | Fork do PokeWilds para tradução em português. |
+| [Balatro Mod Installer](https://github.com/paulor8bit/BalatroMODInstaller) | Ferramenta em Python para facilitar a instalação de mods do Balatro. |
 
 ## 💻 Tecnologias que aparecem por aqui
 
