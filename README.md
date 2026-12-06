@@ -29,7 +29,6 @@ Tenho experiência com um conjunto diversificado de tecnologias, sempre buscando
 - **Jogos e experimentos:** Lua, LÖVE, HTML5 Canvas, p5.js, IKEMEN GO e KOReader (Kindle).
 - **IA, back-end e automação:** Google Gemini, Node.js, Express, Ruby, Python e Git.
 
-Também mantenho estudos e experiências mais antigas, como [battle-rpg-pokemon](https://github.com/paulor8bit/battle-rpg-pokemon), [Pokedex](https://github.com/paulor8bit/Pokedex) e [jogoCampoMinado](https://github.com/paulor8bit/jogoCampoMinado).
 
 
 ## 📫 Como me encontrar
