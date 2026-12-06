@@ -35,12 +35,12 @@ Tenho experiência com um conjunto diversificado de tecnologias, sempre buscando
 
 ## 💻 Tecnologias que aparecem por aqui
 
-- **Web:** JavaScript, TypeScript, React, Vue, Tailwind CSS, HTML e CSS.
-- **Desktop e mobile:** Electron, Capacitor, React Native, Kotlin e Java.
-- **Jogos e experimentos:** Lua, LÖVE, HTML5 Canvas, p5.js, IKEMEN GO e KOReader (Kindle).
-- **IA, back-end e automação:** Google Gemini, Node.js, Express, Ruby, Python e Git.
-
-
+- **Web:** JavaScript, TypeScript, React, Vue, Vite, Tailwind CSS, HTML5 e CSS3.
+- **Mobile e desktop:** Android nativo (Kotlin e Java), Capacitor, React Native e Electron.
+- **Jogos:** Lua com LÖVE, HTML5 Canvas, p5.js, IKEMEN GO e plugins para KOReader (Kindle).
+- **Back-end e dados:** Node.js, Express, Firebase e integração com Dropbox.
+- **IA:** Google Gemini para narração (TTS) e tradução de livros.
+- **Scripts e automação:** Python, Ruby e Git.
 
 ## 📫 Como me encontrar
 
